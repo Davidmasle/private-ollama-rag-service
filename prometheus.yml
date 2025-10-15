@@ -1,0 +1,18 @@
+# prometheus.yml
+global:
+  scrape_interval: 5s          # интервал опроса всех targets
+  evaluation_interval: 5s      # интервал оценки правил (если будут alert rules)
+
+scrape_configs:
+  # --- RAG FastAPI метрики ---
+  - job_name: "ollama-rag"
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["localhost:8001"]
+
+  # --- Дополнительный FastAPI job (если есть другой сервис) ---
+  - job_name: "other-fastapi"
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["localhost:8000"]
+

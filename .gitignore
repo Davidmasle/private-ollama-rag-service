@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtualenv
+venv/
+.env
+
+# Chroma / vector DB
+testing/*
+test_db/*
+test_docs/*
+test_chroma_db/*
+
+chroma_data/*
+chroma_db/*
+chroma_test_db/*
+db/*
+
+# Models (если большие локальные файлы)
+models/*
+
+# Logs
+*.log
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
