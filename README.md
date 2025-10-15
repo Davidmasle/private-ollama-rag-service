@@ -1,6 +1,6 @@
 # Private Ollama RAG service
 
-Проект для локального запуска чат-бота с использованием [Ollama](https://ollama.com/) и [FastAPI](https://fastapi.tiangolo.com/).
+Проект для локального запуска чат-бота с использованием [Ollama](https://ollama.com/) и [FastAPI](https://fastapi.tiangolo.com/) + Chroma для векторного поиска. 
 
 ## Функции
 
